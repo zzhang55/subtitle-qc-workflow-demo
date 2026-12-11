@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧字幕助手"
+  short_description: "视频转文字，按剧本纠错，只输出一份最终字幕 Markdown。"
+  default_prompt: "Use $short-drama-subtitle-assistant to transcribe this short-drama video, correct it with my script as context, and output only one final subtitle markdown file for the requested aspect ratio."

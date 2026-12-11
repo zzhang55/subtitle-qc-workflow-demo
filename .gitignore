@@ -1,0 +1,5 @@
+.env
+.subtitle_tmp/
+*_transcribe_tmp.mp3
+*_raw_transcript.md
+*_corrected_transcript.md
